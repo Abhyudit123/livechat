@@ -1,2 +1,2 @@
 # livechat
-Exported from Caffeine project: LiveChat
+project: LiveChat
