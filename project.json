@@ -1,0 +1,20 @@
+{
+  "overview": "A real-time group chat app where users join with a username, send and receive messages instantly, and see who's online — all in a clean, responsive interface.",
+  "features": [
+    "Join chat with a custom username",
+    "Send and receive messages instantly with live polling",
+    "Online users sidebar with user count",
+    "Auto-scroll to latest messages",
+    "Leave/logout to disconnect",
+    "Responsive layout with collapsible sidebar on mobile"
+  ],
+  "category": "productivity",
+  "tags": [
+    "chat",
+    "real-time",
+    "messaging",
+    "online-users",
+    "group-chat"
+  ],
+  "last_updated": "2026-04-14T04:40:47.838Z"
+}
